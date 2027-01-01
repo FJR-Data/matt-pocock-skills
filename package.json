@@ -12,11 +12,13 @@
     "changeset": "changeset",
     "version": "changeset version && node scripts/sync-plugin-version.mjs",
     "check-plugin-version": "node scripts/sync-plugin-version.mjs --check",
-    "check": "node scripts/check-repo.mjs --base origin/main && npm run check-plugin-version"
+    "check-frontmatter": "node scripts/check-frontmatter.mjs",
+    "check": "node scripts/check-repo.mjs --base origin/main && npm run check-plugin-version && npm run check-frontmatter"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^0.7.0",
-    "@changesets/cli": "^2.30.0"
+    "@changesets/cli": "^2.30.0",
+    "yaml": "^2.9.1"
   },
   "packageManager": "npm@10.9.4"
 }

@@ -1,6 +1,6 @@
 name: Check
 
-# Required by the ruleset on main: a PR merges only when CLAUDE.md's
+# Required by the ruleset on main: a PR merges only when AGENTS.md's
 # invariants hold, since main is what the plugin syncs to every session.
 on:
   pull_request:
@@ -33,3 +33,9 @@ jobs:
 
       - name: Plugin version in sync
         run: npm run check-plugin-version
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check frontmatter
+        run: npm run check-frontmatter

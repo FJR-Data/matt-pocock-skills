@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Checks the repo invariants that CLAUDE.md states, so a PR can't merge
+// Checks the repo invariants that AGENTS.md states, so a PR can't merge
 // while breaking one. Exits 1 and lists every failure.
 //
 // Per-skill checks cover the promoted buckets only: those are what the
